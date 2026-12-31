@@ -1,0 +1,10 @@
+Import monthly_state_kpis as MonthlyState; category_kpis as CategoryKpis.
+Delivered GMV = SUM(MonthlyState[gmv])
+Orders = SUM(MonthlyState[orders])
+Delivered Orders = SUM(MonthlyState[delivered])
+Average Delivered Order Value = DIVIDE([Delivered GMV], [Delivered Orders])
+Late Delivery Rate = DIVIDE(SUM(MonthlyState[late]), SUM(MonthlyState[eligible]))
+Avg Delivery Days = DIVIDE(SUM(MonthlyState[days_sum]), SUM(MonthlyState[days_count]))
+Avg Review = DIVIDE(SUM(MonthlyState[review_sum]), SUM(MonthlyState[review_count]))
+Category GMV = SUM(CategoryKpis[gmv])
+Format amount measures in BRL and rate as percentage.

@@ -1,0 +1,20 @@
+{
+  "orders": 99441.0,
+  "delivered": 96478.0,
+  "gmv": 13221498.11,
+  "eligible": 96470.0,
+  "late": 6534.0,
+  "cancelled": 625.0,
+  "days_sum": 1211491.2034490742,
+  "days_count": 96470.0,
+  "review_sum": 403201.0,
+  "review_count": 98673.0,
+  "late_rate": 0.06773090079817559,
+  "avg_order_value": 137.0415857501192,
+  "avg_delivery_days": 12.558217098051976,
+  "avg_review": 4.086234329553171,
+  "monthly_range": [
+    "2016-09",
+    "2018-10"
+  ]
+}
